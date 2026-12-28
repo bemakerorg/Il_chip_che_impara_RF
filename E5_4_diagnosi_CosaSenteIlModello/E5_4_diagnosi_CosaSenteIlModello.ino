@@ -1,28 +1,7 @@
 /*
  * IL CHIP CHE IMPARA — Modulo 5, esercizio E5.4 — VERSIONE DI DIAGNOSI
- * "Che cosa sente davvero il modello?"  (24/10/2026)
+ * "Che cosa sente davvero il modello?"  
  *
- * NON E' UNO SKETCH DEL LIBRO. E' la versione 3 di E5.4 (finestra da un
- * secondo che scorre a passi di 250 ms lungo tre secondi, nove giudizi),
- * identica in tutto, con UNA sola aggiunta: salva sulla microSD, nella
- * cartella /diagnosi, quello che il modello ha giudicato:
- *   ascolto_01_3s_intero.wav               i tre secondi registrati
- *   ascolto_01_da_0.00s_unknown_0.95.wav   la finestra da 0,00 s, con il
- *   ascolto_01_da_0.25s_accendi_0.80.wav   giudizio del modello nel nome
- *   ... nove finestre in tutto, da 0,00 s a 2,00 s
- * Ogni finestra e' scritta prendendo i campioni dallo stesso punto della
- * memoria da cui li legge il modello: e' proprio quello che il modello ha
- * sentito.
- *
- * Scheda:  Seeed XIAO ESP32-S3 Sense, con la microSD inserita
- *          (la stessa del registratore di E5.1)
- *
- * Arduino IDE -> Strumenti:
- *   Scheda ............... XIAO_ESP32S3
- *   USB CDC On Boot ...... Enabled
- *   PSRAM ................ OPI PSRAM
- *   Partition Scheme ..... quello di serie
- * Monitor seriale a 115200 baud, con "A capo (NL)" selezionato in basso.
  */
 
 // ---- Il nome di questo file cambia con il nome del tuo progetto ----------
