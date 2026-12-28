@@ -1,4 +1,4 @@
-// Il chip che impara — E3.5 (versione 3, da provare)
+// Il chip che impara — E3.5 
 // Legge l'accelerometro, chiede al modello, accende il LED se la scheda e' agitata.
 //
 // PRIMA DI COMPILARE: sostituisci il nome qui sotto con quello della libreria
