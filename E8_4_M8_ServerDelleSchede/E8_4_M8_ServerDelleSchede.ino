@@ -24,7 +24,6 @@
  * Librerie: WebServer, ESPmDNS e WiFi sono gia' nel pacchetto esp32.
  * segreti.h: lo stesso di E8.2 (nome e password della rete).
  *
- * STATO: DA PROVARE. Scritto il 29/11/2026, non compilato.
  */
 
 #include <WiFi.h>
