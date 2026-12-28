@@ -2,46 +2,7 @@
  * IL CHIP CHE IMPARA — Modulo 5, esercizio E5.1
  * "Il dataset della voce"
  *
- * ---------------------------------------------------------------------------
- * NOTA: QUESTO SKETCH È UNA COPIA, ED È VOLUTO.
- *
- * Il codice qui sotto è identico, riga per riga, a quello di
- * E4_2_M4_RegistraWav.ino del Modulo 4. La copia ha solo una ragione
- * editoriale: ogni esercizio ha la sua cartella, così chi apre E5.1 trova il
- * programma al suo posto senza doverlo cercare nel modulo precedente.
- *
- * Non è un errore e non c'è nessuna differenza di funzionamento. Se apri i due
- * file affiancati, l'unica cosa diversa è questo blocco di commento iniziale.
- *
- * Per lo stesso motivo, all'avvio il monitor seriale scrive ancora
- * "per esempio: fischio": è il messaggio originale di E4.2, lasciato com'è
- * di proposito. Per E5.1 cambia soltanto quello che scrivi e che dici.
- * ---------------------------------------------------------------------------
- *
- * Scheda:  Seeed XIAO ESP32-S3 Sense, con una microSD inserita
- *          (fino a 32 GB, formattata FAT32)
- * Scopo:   registrare file audio da dieci secondi sulla microSD, con un nome
- *          che Edge Impulse sa trasformare da solo in etichetta.
- *          Scrivi l'etichetta nel monitor seriale e premi Invio: la scheda
- *          conta fino a tre e registra. Il file si chiamerà, per esempio,
- *          accendi.01.wav, poi accendi.02.wav, e così via.
- *
- * Le quattro etichette di E5.1, da scrivere esattamente così, minuscole:
- *   accendi   spegni   unknown   noise
- *
- * Prima di caricare, in Arduino IDE -> Strumenti:
- *   Scheda ............... XIAO_ESP32S3
- *   USB CDC On Boot ...... Enabled
- *   PSRAM ................ OPI PSRAM    <- indispensabile: 10 s di audio non
- *                                          stanno nella memoria interna
- *
- * Core arduino-esp32 3.x (provato sulla 3.3.11).
- * Monitor seriale a 115200 baud, con "A capo (NL)" selezionato in basso.
- *
- * STATO: PROVATO. È lo stesso programma con cui, nell'esercizio E4.2, è stato
- *        registrato il dataset Suoni su una microSD vera (2 GB, FAT32), fra
- *        fine settembre e inizio ottobre 2026.
- */
+  */
 
 #include <ESP_I2S.h>
 #include <FS.h>
