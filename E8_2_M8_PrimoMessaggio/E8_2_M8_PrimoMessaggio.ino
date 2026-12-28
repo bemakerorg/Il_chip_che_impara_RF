@@ -18,9 +18,6 @@
  *
  * Core arduino-esp32 3.x. Monitor seriale a 115200 baud.
  *
- * STATO: COMPILA, DA PROVARE SU SCHEDA. Scritto il 18/09/2026.
- *        Da verificare: che broker.hivemq.com accetti ancora connessioni
- *        anonime sulla porta 1883, e il nome del suo client web.
  */
 
 #include <WiFi.h>
