@@ -19,9 +19,6 @@
  *
  * Core arduino-esp32 3.x. Monitor seriale a 115200 baud.
  *
- * STATO: PROVATO SU SCHEDA IL 20/11/2026. Sketch 430 555 byte (5%),
- *        variabili 12%. Circa 0,3 fotogrammi al secondo: inferenza di
- *        circa 3,5 secondi, perche' ESP-NN e' spento.
  */
 
 // ---- Il nome di questo file cambia con il nome del tuo progetto ----------
