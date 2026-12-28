@@ -1,21 +1,6 @@
 // Il chip che impara — E3.5 
 // Legge l'accelerometro, chiede al modello, accende il LED se la scheda e' agitata.
 //
-// PRIMA DI COMPILARE: sostituisci il nome qui sotto con quello della libreria
-// scaricata da Deployment (il nome del progetto + _inferencing.h).
-// Per il progetto Vibra e':  #include <Vibra_inferencing.h>
-//
-// Differenze dalla versione del libro:
-// 1. setFullScaleRange(LIS3DHTR_RANGE_2G): la stessa scala usata in E3.3 per
-//    raccogliere i dati. I campioni di "agitato" arrivano al fondo scala di
-//    2 g: se qui la scala fosse un'altra, il segnale non somiglierebbe piu'
-//    a quello di addestramento e il modello potrebbe non riconoscerlo.
-// 2. Il ritmo non e' piu' scritto a mano (16 ms): lo prende dal modello, con
-//    EI_CLASSIFIER_INTERVAL_MS. Su questo modello vale 16,129 ms.
-// 3. Il LED e' quello utente a bordo della XIAO (GPIO 21), non un LED esterno:
-//    cosi' non si cabla niente e la Grove Base resta innestata.
-// 4. Tre lampeggi all'accensione, per sapere che il programma e' partito anche
-//    quando la scheda va a batteria e il monitor seriale non c'e' (E3.6).
 
 #include <NOME_PROGETTO_inferencing.h>
 #include "LIS3DHTR.h"
