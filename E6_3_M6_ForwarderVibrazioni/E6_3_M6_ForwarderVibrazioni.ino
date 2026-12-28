@@ -27,18 +27,6 @@
  *   USB CDC On Boot ...... Enabled
  *   Libreria ............. Seeed Arduino LIS3DHTR (come in E3.2)
  *
- * CHE COSA CAMBIA DALLA VERSIONE DI SETTEMBRE
- *   (le stesse correzioni della versione 4 di E6.1, provata il 26/10)
- *   - I tre assi si leggono in un colpo solo con getAcceleration().
- *   - setHighSolution(true): 12 bit, gradini da 1 mg invece di 4.
- *   - Wire.setClock(400000) dopo begin(), perche' begin() riaccende il bus.
- *   - Niente corse di recupero: se la scheda resta indietro (per esempio
- *     mentre nessuno legge la porta), riparte da adesso. E' la regola di
- *     E3.3: senza, il forwarder misurava 306 Hz invece di 62.
- *   La versione di settembre e' accanto:
- *   E6_3_M6_ForwarderVibrazioni_prima_versione.txt
- *
- * STATO: DA PROVARE SU SCHEDA.
  */
 
 #include "LIS3DHTR.h"
