@@ -10,18 +10,6 @@
  *          conta fino a tre e registra. Il file si chiamerà, per esempio,
  *          fischio.01.wav, poi fischio.02.wav, e così via.
  *
- * Prima di caricare, in Arduino IDE -> Strumenti:
- *   Scheda ............... XIAO_ESP32S3
- *   USB CDC On Boot ...... Enabled
- *   PSRAM ................ OPI PSRAM    <- indispensabile: 10 s di audio non
- *                                          stanno nella memoria interna
- *
- * Core arduino-esp32 3.x (provato sulla 3.3.11).
- * Monitor seriale a 115200 baud, con "A capo (NL)" selezionato in basso.
- *
- * STATO: PROVATO IN PARTE il 15/09/2026, senza microSD: caricamento ok,
- *        PSRAM attiva, microfono avviato, messaggio "microSD non trovata"
- *        corretto. DA PROVARE la registrazione vera con una microSD.
  */
 
 #include <ESP_I2S.h>
