@@ -40,12 +40,6 @@
  *
  * Core arduino-esp32 3.x. Monitor seriale a 115200 baud.
  *
- * STATO: DA PROVARE SU SCHEDA, relè compreso. Versione 1 scritta il
- *        16/09/2026, mai provata. Versione 2 (25/10/2026): costruita su
- *        E5.5 versione 2, PROVATA il 25/10 (build_opt.h, sordina con audio
- *        vero, contatori e riepilogo al minuto), piu' il relè su D1.
- *        Da verificare: che il modulo scatti comandato a 3,3 V e che si
- *        stacchi davvero quando D1 e' ALTO.
  */
 
 // ---- Il nome di questo file cambia con il nome del tuo progetto ----------
