@@ -51,21 +51,6 @@
  *
  * Core arduino-esp32 3.x. Monitor seriale a 115200 baud.
  *
- * CHE COSA CAMBIA DALLA VERSIONE 2 (9 novembre 2026)
- *   Il sensore si legge come nello sketch di E6.3, con cui hai registrato
- *   il normale: se la scheda misura in un altro modo, il modello vede
- *   un'altra ventola.
- *   - I tre assi in un colpo solo con getAcceleration().
- *   - setHighSolution(true): 12 bit, gradini da 1 mg invece di 4.
- *   - Wire.setClock(400000) dopo begin(), perche' begin() riaccende il bus.
- *   - Niente recupero di corsa dentro la finestra.
- *   - Il rele' parte aperto: la ventola si accende solo dopo che la scheda
- *     ha trovato l'accelerometro.
- *   - La riga del monitor mostra le conferme gia' aggiornate.
- *   Versioni precedenti accanto: _prima_versione.txt (settembre),
- *   _versione_2.txt (soglia 10, 8 novembre).
- *
- * STATO: DA PROVARE SU SCHEDA (9 novembre 2026).
  */
 
 // ---- Il nome di questo file cambia con il nome del tuo progetto ----------
