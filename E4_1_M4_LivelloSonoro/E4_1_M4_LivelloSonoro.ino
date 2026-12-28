@@ -13,13 +13,6 @@
  *   USB CDC On Boot ...... Enabled
  *   PSRAM ................ OPI PSRAM
  *
- * Core arduino-esp32 3.x (provato sulla 3.3.11). Con i core 2.x la libreria
- * del microfono ha un altro nome e altre funzioni: questo sketch non compila.
- *
- * Monitor seriale a 115200 baud, oppure Strumenti -> Serial Plotter.
- *
- * STATO: PROVATO SU SCHEDA il 15/09/2026. Silenzio in camera: circa 6-30.
- *        Battito di mani: 150-450; molto vicino o colpo sul tavolo: oltre 1500.
  */
 
 #include <ESP_I2S.h>
