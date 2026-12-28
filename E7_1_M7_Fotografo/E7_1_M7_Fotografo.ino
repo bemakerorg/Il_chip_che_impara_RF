@@ -20,11 +20,6 @@
  *
  * Core arduino-esp32 3.x (scritto per la 3.3.11).
  * Monitor seriale a 115200 baud, con "A capo (NL)" selezionato in basso.
- *
- * STATO: COMPILA, DA PROVARE SU SCHEDA. Scritto il 18/09/2026.
- *        Da verificare: che fotocamera e microSD convivano senza errori,
- *        il PID stampato all'avvio, il peso tipico di una foto in KB,
- *        e se l'immagine esce diritta o capovolta.
  */
 
 #include "esp_camera.h"
