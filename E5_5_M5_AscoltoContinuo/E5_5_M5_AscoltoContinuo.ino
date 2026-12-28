@@ -38,10 +38,6 @@
  *
  * Core arduino-esp32 3.x. Monitor seriale a 115200 baud.
  *
- * STATO: DA PROVARE SU SCHEDA. Versione 1 scritta il 16/09/2026, mai provata.
- *        Versione 2 (25/10/2026): build_opt.h; la sordina non riempie piu' la
- *        finestra di zeri ma di audio vero; contatori e riepilogo al minuto.
- *        In E5.4 DSP + inferenza = 57 ms, dentro i 250 ms del passo.
  */
 
 // ---- Il nome di questo file cambia con il nome del tuo progetto ----------
