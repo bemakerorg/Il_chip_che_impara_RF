@@ -13,7 +13,7 @@
  *   - la libreria del tuo progetto Vista: Deployment -> Arduino library ->
  *     Build, poi Sketch -> #include libreria -> Aggiungi libreria .ZIP
  *   - Strumenti -> PSRAM -> OPI PSRAM
- *   - Strumenti -> Partition Scheme -> Maximum APP (da verificare se serve)
+ *   - Strumenti -> Partition Scheme -> Maximum APP 
  *
  * Core arduino-esp32 3.x. Monitor seriale a 115200 baud.
  */
