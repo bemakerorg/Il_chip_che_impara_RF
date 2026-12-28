@@ -1,6 +1,6 @@
 /*
  * IL CHIP CHE IMPARA — Modulo 5, esercizio E5.4
- * "Il primo ascolto a bordo"  (versione 3, 11/10/2026 — build_opt.h aggiunto il 24/10/2026)
+ * "Il primo ascolto a bordo"  
  *
  * Scheda:  Seeed XIAO ESP32-S3 Sense (nessun sensore esterno, nessuna microSD)
  * Scopo:   far girare sulla scheda il modello della voce addestrato in E5.2.
@@ -38,13 +38,6 @@
  *   PSRAM ................ OPI PSRAM
  *   Partition Scheme ..... quello di serie
  *
- * Core arduino-esp32 3.x (il microfono usa ESP_I2S, come in E4.1 ed E5.1).
- * Monitor seriale a 115200 baud, con "A capo (NL)" selezionato in basso,
- * come in E5.1: senza, il tasto Invio non manda niente alla scheda.
- *
- * STATO: DA PROVARE nella forma esatta (v3 + build_opt.h). Provato il 24/10
- *        come E5_4_diagnosi_CosaSenteIlModello (v3 + microSD) con ESP-NN spento:
- *        8 ascolti su 8 giusti.
  */
 
 // ---- Il nome di questo file cambia con il nome del tuo progetto ----------
