@@ -1,4 +1,4 @@
-// Il chip che impara — E3.3 (versione 2, da provare)
+// Il chip che impara — E3.3
 // Stessa lettura di E3.2, ma nel formato del data forwarder:
 // tre numeri separati da virgola, 62,5 volte al secondo.
 //
