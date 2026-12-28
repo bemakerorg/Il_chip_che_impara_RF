@@ -32,9 +32,6 @@
  *
  * Core arduino-esp32 3.x. Monitor seriale a 115200 baud.
  *
- * STATO: compilato e caricato sulla scheda il 29/11/2026 (957 586 byte,
- *        Partition Scheme Maximum APP), soglia 10 da E6.5. Le prove del
- *        router spento e della scheda staccata sono esercitazioni del libro.
  */
 
 // ---- Il nome di questo file cambia con il nome del tuo progetto ----------
