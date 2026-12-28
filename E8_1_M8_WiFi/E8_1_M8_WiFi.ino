@@ -14,8 +14,6 @@
  *
  * Core arduino-esp32 3.x. Monitor seriale a 115200 baud.
  *
- * STATO: COMPILA, DA PROVARE SU SCHEDA. Scritto il 18/09/2026.
- *        Da verificare: i valori del segnale con e senza antenna.
  */
 
 #include <WiFi.h>
