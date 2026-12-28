@@ -1,17 +1,10 @@
 /*
- * IL CHIP CHE IMPARA — DIAGNOSI di E5.4, 24/10/2026. NON E' UNO SKETCH DEL LIBRO.
+ * IL CHIP CHE IMPARA — DIAGNOSI di E5.4.
  *
  * La scheda giudica due finestre gia' registrate (sono nel file
  * finestre_di_prova.h, accanto a questo) e stampa due cose:
  *   1. alcuni numeri dell'MFCC (il calcolo che trasforma il suono in numeri);
  *   2. il giudizio del modello.
- * Sul computer, con la stessa libreria e le stesse finestre, i numeri sono:
- *   accendi: MFCC somma -0.090  min -3.369  max 2.992  primi -0.919 -0.770 0.979 0.087  ultimo 1.406
- *            Modello: accendi 1.00 noise 0.00 spegni 0.00 unknown 0.00
- *   spegni:  MFCC somma 0.035  min -2.934  max 2.624  primi -0.937 -0.203 0.178 -0.278  ultimo -0.550
- *            Modello: accendi 0.00 noise 0.00 spegni 1.00 unknown 0.00
- * Se l'MFCC della scheda e' diverso, sbaglia il calcolo del suono.
- * Se l'MFCC e' uguale ma il giudizio no, sbaglia la rete neurale.
  *
  * Non serve il microfono, non serve la microSD. Strumenti come sempre:
  * XIAO_ESP32S3, USB CDC On Boot Enabled, PSRAM OPI PSRAM.
