@@ -12,14 +12,10 @@
  * PRIMA di caricare:
  *   - la libreria del tuo progetto Tappi, come in E7.4
  *   - Strumenti -> PSRAM -> OPI PSRAM
- *   - Strumenti -> Partition Scheme -> Maximum APP (da verificare se serve)
+ *   - Strumenti -> Partition Scheme -> Maximum APP
  *
  * Core arduino-esp32 3.x. Monitor seriale a 115200 baud.
  *
- * STATO: DA PROVARE SU SCHEDA. Scritto il 18/09/2026, stessa fotocamera e
- *        stessa preparazione dell'immagine di E7.4. Non compilato: serve
- *        una libreria generata dal progetto. Da verificare: i fotogrammi al
- *        secondo, e che FOMO restituisca bounding_boxes come qui scritto.
  */
 
 // ---- Il nome di questo file cambia con il nome del tuo progetto ----------
