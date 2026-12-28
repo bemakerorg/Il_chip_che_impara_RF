@@ -1,6 +1,6 @@
 /*
  * IL CHIP CHE IMPARA — Modulo 5, esercizio E5.4 (seconda parte)
- * "Che cosa sente davvero il modello?"  (24/10/2026)
+ * "Che cosa sente davvero il modello?"  
  *
  * E' lo sketch di E5.4 identico, con UNA sola aggiunta: salva sulla microSD,
  * nella cartella /diagnosi, quello che il modello ha giudicato:
@@ -14,23 +14,6 @@
  * come la giudica il modello "dalla parte del computer".
  * Serve quando la scheda sbaglia e non si capisce perche'.
  *
- * Il file build_opt.h nella cartella spegne l'acceleratore ESP-NN, come in
- * E5.4 (vedi la spiegazione in E5_4_M5_AscoltoSingolo.ino). Per vedere
- * l'errore di ESP-NN con i tuoi occhi, puoi provare a toglierlo: chiudi e
- * riapri l'IDE, ricarica, e confronta i nomi dei file.
- *
- * Scheda:  Seeed XIAO ESP32-S3 Sense, con la microSD inserita
- *          (la stessa del registratore di E5.1)
- *
- * Arduino IDE -> Strumenti:
- *   Scheda ............... XIAO_ESP32S3
- *   USB CDC On Boot ...... Enabled
- *   PSRAM ................ OPI PSRAM
- *   Partition Scheme ..... quello di serie
- * Monitor seriale a 115200 baud, con "A capo (NL)" selezionato in basso.
- *
- * STATO: PROVATO il 24/10/2026 (16 ascolti; dal 9 al 16 con ESP-NN spento).
- *        La versione con build_opt.h e' DA RIPROVARE.
  */
 
 // ---- Il nome di questo file cambia con il nome del tuo progetto ----------
