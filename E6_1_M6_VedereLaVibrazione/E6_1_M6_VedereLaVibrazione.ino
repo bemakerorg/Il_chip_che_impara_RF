@@ -27,27 +27,6 @@
  *   Libreria ............. Seeed Arduino LIS3DHTR (come in E3.2)
  *
  * Monitor seriale a 115200 baud (va bene anche il Serial Plotter).
- *
- * CHE COSA CAMBIA DALLA VERSIONE DI SETTEMBRE
- *   - I tre assi si leggono in un colpo solo con getAcceleration():
- *     prima ogni asse era letto in due pezzi (byte basso, byte alto), e a
- *     400 letture al secondo il sensore poteva cambiare il valore fra un
- *     pezzo e l'altro.
- *   - setHighSolution(true): 12 bit, gradini da 1 mg invece di 4.
- *   - Wire.setClock(400000) dopo begin(), perche' begin() riaccende il bus.
- *   - Una riga al secondo invece di dieci.
- *   - (versione 3) "ritardi" conta solo i ritardi dell'ultimo secondo, non
- *     il totale dall'accensione: deve stare a 0 in ogni riga. Dopo l'apertura
- *     del monitor seriale la prima riga puo' fare eccezione, perche' mentre
- *     il computer collega la porta USB la scheda resta ferma un istante.
- *   - (versione 4) Niente corse di recupero. Se la scheda resta indietro di
- *     piu' di un intervallo (per esempio mentre il monitor seriale e' chiuso
- *     e le scritte non partono), riparte dall'orario attuale invece di
- *     leggere di corsa tutte le letture perse. E' la regola di E3.3.
- *   La versione di settembre e' accanto: E6_1_M6_VedereLaVibrazione_prima_versione.txt
- *   Le versioni 2 e 3 sono accanto: ..._versione_2.txt e ..._versione_3.txt
- *
- * STATO: DA PROVARE SU SCHEDA.
  */
 
 #include "LIS3DHTR.h"
